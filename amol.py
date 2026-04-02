@@ -1,1 +1,1 @@
-print("AMOL")
+print("ajayL")
